@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="seedless: earn in dollars. spend at home." width="100%">
 </p>
 
-### francis codex
+### codex
 
 head of product engineering at [seedless labs](https://seedlesslabs.xyz). building seedless, a money app for people who get paid in dollars. runs on solana, no seed phrase, dollars to a nigerian bank account in about a minute.
 
